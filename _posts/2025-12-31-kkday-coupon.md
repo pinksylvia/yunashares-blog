@@ -33,18 +33,7 @@ redirect_from:
 
 ## KKday折扣碼優惠：2026年12月大檔活動
 
-### 🔥 1. 雙12活動（即日起至 12/14）
-
-[前往 KKday 雙12活動頁面](https://www.kkday.com/zh-tw/promo/double12?cid=23391&ud1=blogpost)
-
-<table><tbody>
-<tr><td><strong>12A94</strong></td><td>低門檻全站｜94 折，最高折抵 150</td></tr>
-<tr><td><strong>12SV2</strong></td><td>中門檻全站｜滿 3,000 折 200</td></tr>
-<tr><td><strong>12SV75</strong></td><td>高門檻全站｜滿 8,000 折 750</td></tr>
-<tr><td><strong>12EX79</strong></td><td>體驗商品｜早鳥 79 折（旅遊期間 1/1～4/30）</td></tr>
-</tbody></table>
-
-### 📅 2. 12月重點快閃活動時程
+### 📅 1. 12月重點快閃活動時程
 
 | 活動 | 日期 | 活動頁 |
 |------|------|--------|
