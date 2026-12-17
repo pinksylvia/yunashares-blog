@@ -9,7 +9,7 @@ last_updated: "2026/12/17"
 image: /assets/images/kkday-ski-japan-korea.webp
 ---
 
-![日韓滑雪場新手友善行程推薦](/assets/images/kkday-ski-japan-korea.webp)
+<img src="{{ '/assets/images/kkday-ski-japan-korea.webp' | relative_url }}" alt="日韓滑雪場新手友善行程推薦" style="max-width:100%;border-radius:8px;margin:1rem 0;" loading="lazy" />
 
 每年冬天被滑雪照洗版，今年終於輪到你出發了嗎？✋
 
