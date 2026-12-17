@@ -6,7 +6,10 @@ categories: [旅遊攻略, 親子旅遊]
 tags: [滑雪, KKday, 日本滑雪, 韓國滑雪, 北海道, 富士山, 首爾, 冬季旅遊, 新手滑雪, 冬季行程]
 description: "整理 KKday 日韓最推薦的 10 個新手友善滑雪行程，全部含教練、裝備或接送，第一次玩也不怕！2026-27 冬季點數加倍活動（12/18～1/20）＋多張折扣碼同步整理，訂前記得來看！"
 last_updated: "2026/12/17"
+image: /assets/images/kkday-ski-japan-korea.webp
 ---
+
+![日韓滑雪場新手友善行程推薦](/assets/images/kkday-ski-japan-korea.webp)
 
 每年冬天被滑雪照洗版，今年終於輪到你出發了嗎？✋
 
