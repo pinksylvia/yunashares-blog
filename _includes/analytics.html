@@ -7,9 +7,10 @@
   gtag('config', 'G-NDJ7DQF6HV');
   gtag('config', 'AW-18142919086');
 
-  // 聯盟連結點擊追蹤（蝦皮 / Agoda / KKday / Trip.com / 雄獅）
+  // 聯盟連結點擊追蹤（蝦皮 / Agoda / KKday / Klook / Trip.com / 雄獅）
   // 通用事件：affiliate_click（network / link_url / link_text / page_path）
   // KKday 專用事件：kkday_affiliate_click（需含 cid 參數，額外回傳 kkday_cid）
+  // Klook 專用事件：klook_affiliate_click（需含 aid 參數，額外回傳 klook_aid）
   // Trip.com 專用事件：trip_affiliate_click（GA4 重要事件，由 GA4→Ads 匯入）
   // 雄獅 專用事件：lion_affiliate_click（需含 mtld 參數，額外回傳 lion_mtld）
   (function () {
@@ -17,6 +18,7 @@
       { name: 'shopee',     match: /(^|\.)shopee\.tw/i },
       { name: 'agoda',      match: /(^|\.)agoda\.com/i },
       { name: 'kkday',      match: /(^|\.)kkday\.com/i },
+      { name: 'klook',      match: /(^|\.)klook\.com/i },
       { name: 'trip',       match: /(^|\.)trip\.com/i },
       { name: 'liontravel', match: /(^|\.)liontravel\.com/i }
     ];
@@ -34,6 +36,12 @@
     function getCid(href) {
       try {
         return new URL(href, location.href).searchParams.get('cid') || '';
+      } catch (e) { return ''; }
+    }
+
+    function getAid(href) {
+      try {
+        return new URL(href, location.href).searchParams.get('aid') || '';
       } catch (e) { return ''; }
     }
 
@@ -67,6 +75,19 @@
         if (cid) {
           gtag('event', 'kkday_affiliate_click', {
             kkday_cid: cid,
+            link_url: href,
+            link_text: linkText,
+            page_path: location.pathname
+          });
+        }
+      }
+
+      // Klook 專用轉換事件（需含 aid 才觸發）
+      if (network === 'klook') {
+        var aid = getAid(href);
+        if (aid) {
+          gtag('event', 'klook_affiliate_click', {
+            klook_aid: aid,
             link_url: href,
             link_text: linkText,
             page_path: location.pathname
