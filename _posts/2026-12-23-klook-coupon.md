@@ -34,6 +34,23 @@ last_updated: "2026/12/23"
 
 ---
 
+<!-- Klook 動態商品 Widget -->
+<ins class="klk-aff-widget"  data-adid="1697885" data-lang="zh-TW" data-currency="TWD" data-cardH="126" data-padding="92" data-lgH="470" data-edgeValue="655" data-dest_id="28" data-tid="2" data-amount="3" data-prod="dynamic_widget"><a href="//www.klook.com/">Klook.com</a></ins>
+<script type="text/javascript">
+  (function (d, sc, u) {
+    var s = d.createElement(sc),
+      p = d.getElementsByTagName(sc)[0];
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = u;
+    p.parentNode.insertBefore(s, p);
+  })(
+    document,
+    "script",
+    "https://affiliate.klook.com/widget/fetch-iframe-init.js"
+  );
+</script>
+
 ## Klook折扣碼優惠：不限信用卡折扣碼
 
 以下折扣碼不用指定銀行卡別，大多**每個帳號限用 1 次**，數量有限、先用先贏！
