@@ -292,6 +292,10 @@ A：KKday為國旅卡特約商店，3 步驟下單，馬上核銷補助額度：
 3.完成訂單7日後可至國旅卡檢核系統確認<br>
 [**👉🏻點我查看適用商品**](https://www.kkday.com/zh-tw/product/productlist/%E5%9C%8B%E6%97%85%E5%8D%A1%E9%81%A9%E7%94%A8?cid=23391&ud1=blogpost)
 
+### Q：除了KKday，Klook也有折扣碼嗎？
+
+A：有的！台灣用戶可用的折扣碼和信用卡優惠都整理在這裡，下單前可以比價看看：[**👉🏻 Klook 最新折扣碼整理**](/klook-coupon/)
+
 ## KKday x YUNA 讀者優惠折扣碼
 
 YUNA 和 KKday 合作，目前共有 **2 組**讀者專屬折扣碼，趕快全部存起來，結帳前對照用！優惠碼一定要從[**KKday x YUNA 專屬入口**](https://www.kkday.com/zh-tw?cid=23391&ud1=blogpost)點擊進入，才能正常領取使用！
