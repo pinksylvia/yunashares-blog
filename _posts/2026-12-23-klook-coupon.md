@@ -177,11 +177,11 @@ last_updated: "2026/12/23"
 🔶 **國泰世華銀行**<br>
 ＊CUBE 卡＊<br>
 【CUBEJP268812】全日本商品 88 折，不限低消，最高折抵 150<br><br>
-＊長榮航空聯名卡＊<br>
+＊長榮航空聯名卡＊（需從 [**Klook x YUNA 入口**](https://www.klook.com/zh-TW/?aid=105925)進入）<br>
 【KLEHOT7526Q4】極致無限卡 / 無限卡｜海外飯店 75 折，最高折抵 1,500<br>
 【KLEHOT8526Q4】極致御璽卡 / 御璽卡｜海外飯店 85 折，最高折抵 500
 
-🔶 **中國信託銀行**（需從中信活動頁的指定連結進入 Klook）<br>
+🔶 **中國信託銀行**（需從 [**Klook x YUNA 入口**](https://www.klook.com/zh-TW/?aid=105925)進入）<br>
 ＊LINE Pay 卡＊<br>
 【CTBCLP26102】海外商品 10% LINE POINTS 回饋，單筆最高 1,000 點，每月限量 100 組<br>
 【CTBCLP2642】全站商品 4% LINE POINTS 回饋，單筆最高 80 點，每月限量 520 組（美食類不適用）<br>
