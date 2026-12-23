@@ -246,4 +246,25 @@ A：同樣的行程可以和 KKday 比價再下單，YUNA 也有讀者專屬折�
 
 ＊折扣碼內容與名額以 Klook 結帳頁面顯示為準。
 
+## 相關頁面
+
+👉 [**【KKday折扣碼】2026最新折扣碼及信用卡優惠大整理｜YUNA 讀者專屬碼 KKYUNA94**](/kkday-coupon/)
+
 [👉 Klook x YUNA 入口，點這裡進入選購](https://www.klook.com/zh-TW/?aid=105925)
+
+<!-- Klook 搜尋框 Widget -->
+<ins class="klk-aff-widget"  data-wid="105925" data-height="340px"  data-adid="1697886" data-lang="zh-TW" data-prod="search_vertical" data-currency="TWD"><a href="//www.klook.com/?aid=">Klook.com</a></ins>
+<script type="text/javascript">
+  (function (d, sc, u) {
+    var s = d.createElement(sc),
+      p = d.getElementsByTagName(sc)[0];
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = u;
+    p.parentNode.insertBefore(s, p);
+  })(
+    document,
+    "script",
+    "https://affiliate.klook.com/widget/fetch-iframe-init.js"
+  );
+</script>
