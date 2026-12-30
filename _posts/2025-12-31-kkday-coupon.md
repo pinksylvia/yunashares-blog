@@ -1,17 +1,17 @@
 ---
 layout: post
-title: "【KKday折扣碼】2026最新折扣碼及信用卡優惠大整理(2026.12月最新)"
+title: "【KKday折扣碼】2027最新折扣碼及信用卡優惠大整理(2027.1月最新)"
 date: 2026-07-01
 categories: [親子旅遊, 購物折扣]
 tags: [KKday, KKDAY折扣碼, 信用卡優惠, 旅遊優惠, 機票優惠, 票券優惠, 親子旅遊]
 description: "持續更新每月KKday最新折扣碼及信用卡優惠，YUNA讀者專屬獨家折扣碼KKYUNA94，每個帳號可使用6次，結帳前記得來這頁刷一下，找到隱藏版優惠！"
-last_updated: "2026/12/01"
+last_updated: "2027/01/01"
 pin: true
 redirect_from:
   - /親子旅遊/購物折扣/kkday-coupon/
 ---
 
-你常常使用KKday來訂旅遊行程嗎？這裡會持續更新2026年每月KKday最新折扣碼及信用卡優惠，訂票前記得來刷一下，可能會找到一些隱藏版的優惠喔！YUNA有爭取到讀者專屬獨家折扣碼：**KKYUNA94**，每個帳號都可以使用6次，本頁面優惠碼需從[**KKday x YUNA專屬入口**](https://www.kkday.com/zh-tw?cid=23391&ud1=blogpost)點擊進入，才能正常領取使用！其他特別划算可以優先使用的，也都幫各位劃重點啦！
+你常常使用KKday來訂旅遊行程嗎？這裡會持續更新2027年每月KKday最新折扣碼及信用卡優惠，訂票前記得來刷一下，可能會找到一些隱藏版的優惠喔！YUNA有爭取到讀者專屬獨家折扣碼：**KKYUNA94**，每個帳號都可以使用6次，本頁面優惠碼需從[**KKday x YUNA專屬入口**](https://www.kkday.com/zh-tw?cid=23391&ud1=blogpost)點擊進入，才能正常領取使用！其他特別划算可以優先使用的，也都幫各位劃重點啦！
 
 > 🆕 **YUNA 讀者專屬碼，快存起來！**
 > - 🎟️ **KKYUNA94**｜全站滿 1,500 享 94 折，上限折抵 200（每帳號可用 6 次，長期有效）
@@ -31,17 +31,32 @@ redirect_from:
 
 ---
 
-## KKday折扣碼優惠：2026年12月大檔活動
+## KKday折扣碼優惠：2027年1月大檔活動
 
-### 📅 1. 12月重點快閃活動時程
+### 🎊 1. 走春全站優惠（1/1 ～ 2/28）
+
+[前往 KKday 走春活動頁面](https://www.kkday.com/zh-tw/promo/new-year?cid=23391&ud1=blogpost)
+
+<table><tbody>
+<tr><td><strong>01A95</strong></td><td>低門檻全站｜94 折，最高折抵 150</td></tr>
+<tr><td><strong>01SV2</strong></td><td>中門檻全站｜滿 3,000 折 200</td></tr>
+<tr><td><strong>01EBS</strong></td><td>早鳥行程體驗｜滿 10,000 折 800</td></tr>
+</tbody></table>
+
+### 📅 2. 1月重點快閃活動時程
 
 | 活動 | 日期 | 活動頁 |
 |------|------|--------|
-| 🎖️ 會員日 | 12/7 ～ 12/13 | [前往頁面](https://www.kkday.com/zh-tw/promo/vip-member?cid=23391&ud1=blogpost) |
-| ⚡ 月中快閃活動 | 12/17 ～ 12/19 | [前往頁面](https://www.kkday.com/zh-tw/promo/flashday?cid=23391&ud1=blogpost) |
-| ✈️ 飛航日 | 12/27 | [前往頁面](https://www.kkday.com/zh-tw/promo/27-flash-sale?cid=23391&ud1=blogpost) |
-| ⚡ 月底閃購日 | 12/28 ～ 12/31 | [前往頁面](https://www.kkday.com/zh-tw/promo/flashday?cid=23391&ud1=blogpost) |
+| 🎖️ 會員日 | 1/7 ～ 1/13 | [前往頁面](https://www.kkday.com/zh-tw/promo/vip-member?cid=23391&ud1=blogpost) |
+| 🎫 超級票券日 | 1/17 ～ 1/19 | 活動頁待公布 |
+| ✈️ 飛航日 | 1/27 | [前往頁面](https://www.kkday.com/zh-tw/promo/27-flash-sale?cid=23391&ud1=blogpost) |
+| ⚡ 月底閃購日 | 1/29 ～ 1/31 | [前往頁面](https://www.kkday.com/zh-tw/promo/flashday?cid=23391&ud1=blogpost) |
 
+### 💳 3. 銀行新卡優惠上線
+
+- ‼️ **玉山全卡**｜【**ESUNBS92JAN**】釜山通行證滿 2,500 享 92 折（至 1/31）
+- **中信 uniopen 聯名卡**｜【**UO2788**】全球行程體驗滿 2,000 享 88 折，最高折抵 420（至 6/30）
+- **國泰長榮航空聯名卡**｜【**CUBEVA600JAN**】全球商品滿 6,000 折 600（至 1/31）
 
 <!-- KKday 熱門商品推薦 Widget -->
 <ins class="kkday-product-media" data-oid="5018" data-amount="3" data-origin="https://kkpartners.kkday.com"></ins>
@@ -51,7 +66,7 @@ redirect_from:
 
 以下全站折扣碼需點選[**KKday x YUNA專屬入口**](https://www.kkday.com/zh-tw?cid=23391&ud1=blogpost)至KKday購買商品才能成功使用，中途不能換瀏覽器或跳轉其他導購網站！
 
-### 🎟️ 全站神券（KOL 碼皆至 12/31）
+### 🎟️ 全站神券（KOL 碼皆至 2027/1/31）
 
 <table><tbody>
 <tr><td><strong>KKAFF400</strong></td><td>全站商品滿 5,000 折 400</td></tr>
@@ -88,98 +103,61 @@ redirect_from:
 
 ## KKday折扣碼優惠：特定類別與長線折扣碼
 
-### 🎿 日韓冬季滑雪專區
+### 🎿 日韓滑雪與冬季專區
 
 > 10 個新手友善滑雪行程（含教練、裝備、接送）＋**12/18～1/20 點數加倍**，詳見 👉🏻 [**KKday 日韓滑雪行程推薦完整介紹**](/kkday-ski-japan-korea/)
 
 | 折扣碼 | 優惠內容 | 期限 |
 |--------|----------|------|
-| **TWWIN65** | 冬季專案＋日韓滑雪滿 USD 100 享 65 折，最高折抵 USD 35 | 12/15 ～ 2027/1/11 |
-| **JPKRSKI88** | 日韓滑雪滿 6,000 享 88 折，最高折抵約 640 | — |
-| **26GWINTERTE92** | 冬季專案低門檻滿 USD 50 享 92 折，最高折抵 USD 5 | 至 2027/3/31 |
-| **26GWINTERTE88** | 冬季專案高門檻滿 USD 500 享 88 折，最高折抵 USD 60 | 至 2027/3/31 |
+| **TWWIN65** | 冬季專案＋日韓滑雪滿 USD 100 享 65 折，最高折抵 USD 35 | 至 2027/1/10 |
+| **JPKRSKI88** | 日韓滑雪滿 6,000 享 88 折（以 USD 200 計），最高折抵約 640 | 至 2027/2/27 |
+| **26GWINTERTE92** | 冬季專案（溫泉・雪・極光・避冬）低門檻滿 USD 50 享 92 折，最高折抵 USD 5 | 至 2027/2/28 |
+| **26GWINTERTE88** | 冬季專案（溫泉・雪・極光・避冬）高門檻滿 USD 500 享 88 折，最高折抵 USD 60 | 至 2027/2/28 |
 
-### ❄️ 12月新上架｜冬季限定
+### 🇹🇼 台灣交通與活動
 
-- 【TWWIN65】冬季專案＋日韓滑雪｜滿 USD 100 享 65 折，最高折抵 USD 35（12/15～2027/1/11）
-- 【12HKOP40OFF】香港海洋公園 12 月出發限定｜滿 HKD 300（約 1,260）享 65 折，最高折抵 HKD 370（約 1,550）（至 12/9）
-- 【JPDEC261】日本冬季行程 / 體驗滿 10,000 折 1,200（至 12/31）
-- 【JPDEC262】日本全站滿 7,000 折 500（至 12/31）
-- 【EUTRWINTER26】歐洲交通 94 折
-
-### 🇹🇼 台灣活動與長程線
-
-- 【THSR26OF5】高鐵結帳滿 2,200 享 95 折（可搭配原活動 65 折起，至 12/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/transportation/taiwan?cid=23391&ud1=blogpost)
-- 【26TRANS】台灣點對點機場接送 94 折（至 12/31）
-- 【26EXNEW】KKday 展覽新客 95 折（至 12/31）
-- 【WKNEX97】展覽、景點、親子滿 1,200 享 3% 折扣（至 12/31）
-- 【WKNME98】餐券滿 4,000 享 2% 折扣（至 12/31）
-- 【LH500】長程線（歐美紐澳）滿 10,000 折 500（適用加州迪士尼、瑞士通行證，至 12/31）
-- 【LH50002】長程線（歐美紐澳）滿 5,000 折 150（至 12/31）
-
-### 🎢 景點門票、樂園與賽事
-
-- 【DLPTW95】巴黎迪士尼滿 USD 150 享 9 折，最高折抵 USD 25（至 12/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/product/20829?cid=23391&ud1=blogpost)
-- 【DEPLH26】歐美樂園 / 好萊塢環球 / 加州迪士尼 95 折，最高折抵 USD 15
-- 【GOFUKUOKA】YokaBus 福岡一日遊 5 折（至 2027/2/28）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/promo/fukuoka_yokabus?cid=23391&ud1=blogpost)
+- 【THSR26OF5】高鐵結帳滿 2,200 享 95 折（可搭配原活動 65 折起，至 2027/12/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/transportation/taiwan-rail?cid=23391&ud1=blogpost)
+- 【THSRHL5000】高鐵假期滿 5,000 折 250（至 2027/12/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/theme/thsr-holiday?cid=23391&ud1=blogpost)
+- 【THSRHL8000】高鐵假期滿 8,000 折 600（至 2027/12/31）
+- 【TWRAIL100】臺鐵車票滿 1,000 折 100（至 2027/2/28）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/transportation/taiwan-rail?cid=23391&ud1=blogpost)
+- 【26TRANS】台灣點對點機場接送 94 折（至 2027/3/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/trans/airport_transfer?cid=23391&ud1=blogpost)
+- 【26EXNEW】展覽新客 95 折（至 2027/6/30）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/promo/exhibition?cid=23391&ud1=blogpost)
+- 【WKNEX97】**每週五限定**｜展覽、景點、親子滿 1,200 享 97 折（至 2027/3/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/promo/taiwan-travel?cid=23391&ud1=blogpost)
+- 【WKNME98】**每週三限定**｜餐券滿 4,000 享 98 折（至 2027/3/31）
 
 ### 🚆 日本交通與行程
 
-- 【26AWJPTOUR】日本行程與體驗不限門檻 93 折，最高折抵 1,000（至 12/31）
-- 【JPTAXFREE】日本退稅新制｜全日本商品滿 3,000 享 9 折，最高折抵 500（至 12/31）
-- 【JPAIRPORT】日本機場接送滿 1,500 享 95 折（至 12/31）
-- 【JPKRSKI88】日韓滑雪滿 6,000 享 88 折，最高折抵約 640
+- 【26AWJPTOUR】日本行程與體驗不限門檻 93 折，最高折抵 1,000（至 2027/2/28）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/promo/winter-in-japan?cid=23391&ud1=blogpost)
+- 【JPDEC261】日本冬季行程 / 體驗滿 10,000 折 1,200（至 2027/2/28）
+- 【JPDEC262】日本全站滿 7,000 折 500（至 2027/2/28）
+- 【JPAIRPORT】日本機場接送滿 1,500 享 95 折，最高折抵 150（至 2027/1/31）
+- 【JPTRAIN】日本鐵路不限低消享 95 折，上限折抵 150（至 2027/1/31）[**👉🏻點我查看適用商品**](https://www.kkday.com/zh-tw/transportation/japan-rail?cid=23391&ud1=blogpost)
+- 【JPNEWTRAIN】日本鐵路新戶限定，不限低消享 93 折，上限折抵 100（至 2027/1/31）
 - 【HFP5OFF】豪華版關西樂享周遊券買一送一再折 3%（至 2027/2/27）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/product/528208?cid=23391&ud1=blogpost)
-- 【JPTRAIN】日本鐵路不限低消享 95 折，上限折抵 150（至 12/31）[**👉🏻點我查看適用商品**](https://www.kkday.com/zh-tw/transportation/japan-rail?cid=23391&ud1=blogpost)
-- 【JPNEWTRAIN】日本鐵路新戶限定，不限低消享 93 折（至 12/31）
-- 【KKJPTRAIN】日本鐵路 94 折，上限折抵 150（至 12/31）
+- 【GOFUKUOKA】YokaBus 福岡一日遊 5 折（至 2027/2/28）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/promo/fukuoka_yokabus?cid=23391&ud1=blogpost)
 
-### 🇰🇷 韓國專區
+### 🌍 歐洲 / 澳洲
 
-- 【26KRGOJ】韓國商品滿 1,500 享 98 折（最高折抵 120，至 12/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/promo/visit-korea?cid=23391&ud1=blogpost)
-- 【26KDRAMA15】韓劇拍攝地指定行程滿 2,000 折 450，限 25 支商品（至 12/31）
-- 【KPERF30】韓國指定公演 7 折，最高折抵約 470（至 12/31）
-- 【KPERF20】首爾指定音樂劇最高 8 折（至 12/31）
-- 【KPERF15】指定展覽與表演最高 85 折（至 12/31）
-- 【26BTOWELL】釜山療癒體驗（衝浪、立槳、寺院健行、汗蒸幕 Spa）6 折，最高折抵 600（至 12/31）
-
-### 🌏 東南亞 / 澳洲
-
-- 【26TWTH350】泰國滿 3,500 折 350
-- 【26TWTH94】泰國滿 1,200 享 94 折
-- 【26TWTH65】泰國滿 2,000 享 65 折
-- 【26TWSEA300】東南亞滿 3,500 折 300
-- 【26TWSEA92】東南亞滿 2,000 享 92 折
-- 【26PH600】菲律賓全商品滿 3,000 折 600（至 12/31）
-- 【D11PH70】菲律賓全商品滿 1 元享 7 折，每筆最高折抵 1,000
-- 【KKQLD2692】澳洲昆士蘭指定商品滿 2,500 享 92 折，最高折抵 400
-- 【KKQLD2612】澳洲昆士蘭全商品滿 8,000 折 1,200
-- 【KGC2692】澳洲黃金海岸指定商品滿 2,000 享 92 折，最高折抵 300
-- 【KKGC26888】澳洲黃金海岸全商品滿 6,000 折 888
-
-### 🏨 極光、冬季專案、郵輪與住宿
-
-- 【26AUR94】極光早鳥｜滿 10,000 享 94 折，最高折抵 2,000（至 12/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/promo/aurora?cid=23391&ud1=blogpost)
-- 【26GWINTERTE92】冬季專案（溫泉・雪・極光・避冬）低門檻｜滿 USD 50 享 92 折，最高折抵 USD 5（至 2027/3/31）
-- 【26GWINTERTE88】冬季專案（溫泉・雪・極光・避冬）高門檻｜滿 USD 500 享 88 折，最高折抵 USD 60（至 2027/3/31）
-- 【RCIKKDAY】皇家加勒比指定航次 全單 95 折（至 12/31，限 4 支指定商品）
-- 【KKHOTELNEW】全球住宿新客不限低消享 92 折，上限折抵 300（至 12/31）
-- 【KKHOTEL】全球住宿舊客不限低消享 95 折，上限折抵 200（至 12/31）
-- 【WEDKKHOTEL】週三台灣飯店晚鳥 9 折[**👉🏻點我查看適用商品**](https://www.kkday.com/zh-tw/promo/kkhotel?cid=23391&ud1=blogpost)
+- 【EURO89】歐洲商品滿 15,000 享 89 折，最高折抵 1,750（至 2027/3/31）[**👉🏻查看商品**](https://www.kkday.com/zh-tw/promo/europe?cid=23391&ud1=blogpost)
+- 【EUTRWINTER26】歐洲交通指定商品滿 USD 350 享 95 折（至 2027/1/30）
+- 【KKQLD2692】澳洲昆士蘭指定商品滿 2,500 享 92 折，最高折抵 400（至 2027/6/30）
+- 【KKQLD2612】澳洲昆士蘭全商品滿 8,000 折 1,200（至 2027/6/30）
+- 【KKGC2692】澳洲黃金海岸指定商品滿 2,000 享 92 折，最高折抵 300（至 2027/6/30）
+- 【KKGC26888】澳洲黃金海岸全商品滿 6,000 折 888（至 2027/6/30）
 
 ## KKday折扣碼優惠：每週目的地日專屬
 
 <table><tbody>
-<tr><th>目的地日</th><th>折扣碼</th><th>優惠內容</th></tr>
-<tr><td>週一（港澳中日）</td><td>HMCDAY</td><td>滿 1,500 享 94 折，上限折抵 150</td></tr>
-<tr><td>週二（釜山/大邱/慶州）</td><td>BSDAY</td><td>滿 2,200 享 96 折，上限折抵 180</td></tr>
-<tr><td>週三（東南亞）</td><td>SEADAY</td><td>滿 1,700 享 93 折，上限折抵 130</td></tr>
-<tr><td>週四（全日本）</td><td>JPDAY</td><td>滿 1,000 享 94 折，上限折抵 200</td></tr>
-<tr><td>週四（首爾/京畿道/仁川）</td><td>SELDAY</td><td>滿 2,500 享 93 折，上限折抵 250</td></tr>
-<tr><td>週五（全日本）</td><td>JPDAY</td><td>滿 1,000 享 94 折，上限折抵 200</td></tr>
-<tr><td>週五（台灣）</td><td>TWDAY</td><td>滿 1,800 享 92 折，上限折抵 200</td></tr>
-<tr><td>週六（歐美）</td><td>EADAY</td><td>滿 6,000 享 94 折，上限折抵 600</td></tr>
-<tr><td>週日（紐澳）</td><td>OCDAY</td><td>滿 5,000 享 93 折，上限折抵 600</td></tr>
+<tr><th>目的地日</th><th>折扣碼</th><th>優惠內容</th><th>出發期限</th></tr>
+<tr><td>週一（港澳中日）</td><td>HMCDAY</td><td>滿 1,500 享 94 折，上限折抵 150</td><td>～2027/2/28</td></tr>
+<tr><td>週二（釜山/大邱/慶州）</td><td>BSDAY</td><td>滿 2,200 享 96 折，上限折抵 180</td><td>～2027/3/31</td></tr>
+<tr><td>週三（東南亞）</td><td>SEADAY</td><td>滿 1,700 享 93 折，上限折抵 130</td><td>～2027/3/31</td></tr>
+<tr><td>週四（全日本）</td><td>JPDAY</td><td>滿 1,000 享 94 折，上限折抵 200</td><td>～2027/6/30</td></tr>
+<tr><td>週四（首爾/京畿道/仁川）</td><td>SELDAY</td><td>滿 2,500 享 93 折，上限折抵 250</td><td>～2027/2/28</td></tr>
+<tr><td>週五（全日本）</td><td>JPDAY</td><td>滿 1,000 享 94 折，上限折抵 200</td><td>～2027/6/30</td></tr>
+<tr><td>週五（台灣）</td><td>TWDAY</td><td>滿 1,800 享 92 折，上限折抵 200</td><td>～2027/6/30</td></tr>
+<tr><td>週六（歐美）</td><td>EADAY</td><td>滿 6,000 享 94 折，上限折抵 600（加州迪士尼不可使用）</td><td>～2027/2/28</td></tr>
+<tr><td>週日（紐澳）</td><td>OCDAY</td><td>滿 5,000 享 93 折，上限折抵 600</td><td>～2027/2/28</td></tr>
 </tbody></table>
 
 ## KKday折扣碼優惠：銀行信用卡及行動支付優惠
@@ -188,77 +166,38 @@ redirect_from:
 
 ### 各家銀行信用卡支付優惠
 
-🔶 **[玉山銀行](https://www.kkday.com/zh-tw/promo/esun?cid=23391&ud1=blogpost)**<br>
+🔶 **[玉山銀行](https://www.kkday.com/zh-tw/promo/esun?cid=23391&ud1=blogpost)**（至 2027/1/31）<br>
+＊全卡＊ 🆕<br>
+‼️【**ESUNBS92JAN**】釜山通行證滿 2,500 享 92 折<br>
+【ESUN2701660】日韓門票、交通（東迪、關西豪華周遊券可用）滿 6,400 折 660<br>
+【ESUN11002701】全球行程體驗、各類團體滿 7,000 折 1,100<br><br>
 ＊國旅卡＊<br>
-【ESUNHS2612】高鐵假期滿 8,000 折 1,600<br>
-【TR360TWDEC26】台灣全商品滿 2,000 折 360<br>
-【TR120TWDEC26】台灣展覽樂園票券滿 1,000 折 120<br>
-【TR600TWDEC26】全球門票、交通（東迪、釜通可用）滿 5,500 折 600<br>
-【TR570TWDEC26】全球商品、行程體驗滿 3,500 折 570<br>
-【TR1400TWDEP】全球商品、行程體驗滿 7,700 折 1,400<br><br>
-＊全卡＊<br>
-【ESUNTWDEC26】台灣全商品滿 700 折 40<br>
-【ESUN2692】日韓附加權益（機場接送、餐飲、包車、貴賓室、快速通關等）滿 1,500 享 92 折
+【ESUNHS2701】高鐵假期滿 8,000 折 1,600<br>
+【TR570TWJAN27】全球商品、行程體驗滿 3,500 折 570<br>
+【TR360TWJAN27】台灣全商品滿 2,000 折 360
 
 🔶 **[中國信託銀行](https://www.kkday.com/zh-tw/promo/ctbc_linepay?cid=23391&ud1=blogpost)**<br>
-【CTBCLP182612】LINE Pay 卡專屬｜滑雪行程 / 團體 / 迷你團 / 多日遊行程體驗滿 4,000 享 18% LINE Points 回饋（上限 2,000 點）
+＊uniopen 聯名卡＊ 🆕<br>
+【UO2788】全球行程體驗滿 2,000 享 88 折，最高折抵 420（至 2027/6/30）<br><br>
+＊LINE Pay 卡＊<br>
+【CTBCLP152701】行程體驗商品享 15% LINE Points 回饋（至 2027/1/31）
 
-🔶 **[台新 Richart 卡](https://www.kkday.com/zh-tw/promo/richart?cid=23391&ud1=blogpost)**<br>
-切換玩旅刷方案，全站商品最高享 3.3% 台新 Point 回饋<br>
-【TSNEW26】東南亞 / 歐美紐澳商品新戶滿 1,800 折 300<br>
-【TS26H2350】全球商品滿 6,500 折 530
+🔶 **[國泰世華銀行](https://www.kkday.com/zh-tw/promo/cube?cid=23391&ud1=blogpost)**（至 2027/1/31）<br>
+＊長榮航空聯名卡＊ 🆕<br>
+【CUBEVA600JAN】全球商品滿 6,000 折 600<br><br>
+＊CUBE 卡＊<br>
+【CUBE27JAN600】全球商品滿 6,000 折 600
 
-🔶 **[星展銀行 饗樂生活卡](https://www.kkday.com/zh-tw/promo/dbs?cid=23391&ud1=blogpost)**<br>
-【卡號前 8 碼＋DBS26】全站最高 8 折<br>
-【DBSJK2612】KKday 日韓行程 / 體驗商品 75 折<br>
-【DBSKDDI12】KDDI 高速原生日本 eSIM 5 折<br>
-【DBSJPTRAIN】日本鐵路滿 2,500 限折 160
+🔶 **[JCB 晶緻卡 / 極緻卡](https://www.kkday.com/zh-tw/promo/jcb_precious?cid=23391&ud1=blogpost)**（至 2027/1/31）<br>
+【27JCB01】台日韓港澳泰越（體驗、票券、指定交通）滿 2,500 折 250
 
-🔶 **[台北富邦悍勇卡 / J卡](https://www.kkday.com/zh-tw/promo/guadians_braves?cid=23391&ud1=blogpost)**<br>
-＊悍勇卡專屬＊<br>
-【FUBON300H2】票券類商品滿 3,000 折 320<br>
-【FUBONAIRPORT】全球包車 / 機場接送滿 1,200 折 100<br>
-【FUBONSP7510】全球運動商品滿 1,000 享 75 折<br>
-【FUBONLH500】歐美加紐澳商品滿 3,000 現折 300<br>
-【FUBONSKATING】大魯閣 Roller186 滑輪場買一送一<br>
-【FUBONBASEBALL】全台大魯閣棒壘球打擊場買一送一<br>
-【FUBONTOKYO】東京商品滿 1,500 折 450<br><br>
-＊J卡專屬＊<br>
-【JCARD1000DEC】日本機票現折 1,000<br>
-【JCARD26DEC】行程體驗滿 4,400 折 480<br>
-【JCARD121200】日本機加酒 / 機票組合滿額折 1,200<br>
-【JCARD2693】海外包車 / 機場接送 / 機場服務滿 1,500 享 93 折
-
-🔶 **[JCB 晶緻卡 / 極緻卡](https://www.kkday.com/zh-tw/promo/jcb_precious?cid=23391&ud1=blogpost)**<br>
-【26JCB12】日韓港澳泰越商品滿 2,000 折 200<br>
-【JCBJPTRAIN】JR 點對點滿 2,500 限折 160
-
-🔶 **[國泰世華銀行](https://www.kkday.com/zh-tw/promo/cube?cid=23391&ud1=blogpost)**<br>
-＊CUBE 卡＊ 搭配「趣旅行」權益享全站 3.3% 小樹點回饋<br>
-【CUBE26DEC240】全戶全球商品滿 3,000 折 240<br>
-【CUBE26DEC600】全戶全球商品滿 6,000 折 600<br>
-【CUBNEW26】日本 / 紐澳美加商品新戶滿 2,100 折 350<br><br>
-＊蝦皮聯名卡＊ 全站最高 7% 蝦幣回饋<br>
-【CUB26H2SP8】日韓 / 東南亞 / 歐美紐澳商品：滿 1,000 享 8 折（上限折抵 350）<br>
-【CUB26H2SP180】全球商品：滿 2,200 折 180<br>
-【CUB26H1SP9】新戶專屬｜全球商品滿 2,000 享 9 折
+🔶 **[星展銀行 饗樂生活卡](https://www.kkday.com/zh-tw/promo/dbs?cid=23391&ud1=blogpost)**（至 2027/12/31）<br>
+【DBS0827】全球商品不限金額 8 折，每次最高折抵 150
 
 ### 行動支付優惠
 
-🔶 **AFTEE**（免註冊 / 免綁卡 / 免下載）<br>
-【AFTEE85DEC】全站 85 折，最高折抵 80<br>
-【AFTEEFLYDEC】海外機票無條件現折 1,000
-
-🔶 **[街口支付](https://www.kkday.com/zh-tw/promo/jko?cid=23391&ud1=blogpost)**<br>
-【JKO26H1】新戶｜全球商品滿 3,500 折 350<br>
-【JKO9626】全球商品 96 折無上限<br>
-【JKOJP2612】日本商品單筆滿 2,500 折 150<br>
-【JKO245H2612】全球商品單筆滿 3,500 折 245
-
-🔶 **全支付**<br>
-【PX9626】全球商品 96 折無上限<br>
-【PX8826】全球行程體驗 88 折，上限折抵 300<br>
-【PX90026】跨年春節早鳥行程滿 8,000 折 900
+🔶 **[街口支付](https://www.kkday.com/zh-tw/promo/jko?cid=23391&ud1=blogpost)**（至 2027/1/31）<br>
+【JKOJP2701】日本商品滿 2,500 折 150
 
 ## KKday折扣碼優惠：每週固定卡別爆品限搶
 
@@ -272,7 +211,16 @@ redirect_from:
 
 ### 📆 每週五限定｜台新 Richart 卡
 
-切換玩旅刷方案，全戶全球商品滿 3,000 折 240，活動最高享 **16.6% 優惠**，每週折扣碼請見 [**👉🏻活動頁**](https://www.kkday.com/zh-tw/promo/richart?cid=23391&ud1=blogpost)
+切換玩旅刷方案，全戶全球商品滿 3,000 折 240，活動最高享 **16.6% 優惠** [**👉🏻活動頁**](https://www.kkday.com/zh-tw/promo/richart?cid=23391&ud1=blogpost)
+
+1 月每週五折扣碼：
+
+| 日期 | 折扣碼 |
+|------|--------|
+| 1/1 | TS270101 |
+| 1/8 | TS270108 |
+| 1/15 | TS270115 |
+| 1/22 | TS270122 |
 
 ### 📆 每週六限定｜國泰世華 CUBE 卡
 
